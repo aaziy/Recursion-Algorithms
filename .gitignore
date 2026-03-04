@@ -1,0 +1,214 @@
+# ============================================================================
+# C++ COMPILATION OUTPUT
+# ============================================================================
+
+# Compiled Object files
+*.o
+*.obj
+*.out
+
+# Compiled Dynamic libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.exe.stackdump
+*.app
+a.out
+
+# ============================================================================
+# IDE & EDITOR FILES
+# ============================================================================
+
+# Visual Studio
+.vs/
+.vscode/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.sln.DotSettings
+.vs
+x64/
+Debug/
+Release/
+
+# Code::Blocks
+*.layout
+*.depend
+*.cbp
+bin/
+obj/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# Emacs
+*~
+\#*\#
+.\#*
+*.el
+
+# Atom
+.atom/
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ============================================================================
+# OS & SYSTEM FILES
+# ============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+.Trash/
+
+# ============================================================================
+# BUILD ARTIFACTS
+# ============================================================================
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Make
+*.o
+*.a
+*.so
+
+# Ninja
+.ninja_deps
+.ninja_log
+
+# ============================================================================
+# DEPENDENCY FILES
+# ============================================================================
+
+# Conan
+conaninfo.txt
+conanbuildinfo.cmake
+
+# vcpkg
+vcpkg_installed/
+
+# ============================================================================
+# DEBUG & PROFILING
+# ============================================================================
+
+# Debug symbols
+*.pdb
+*.dSYM/
+*.su
+*.gch
+*.pch
+
+# Profiling
+*.prof
+gmon.out
+callgrind.out
+
+# ============================================================================
+# LOGS & TEMPORARY FILES
+# ============================================================================
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# ============================================================================
+# MISC
+# ============================================================================
+
+# Backup files
+*.bak
+*.backup
+*.old
+*~
+*.orig
+
+# Core dumps
+core
+core.*
+
+# ============================================================================
+# PROJECT SPECIFIC
+# ============================================================================
+
+# Compiled binaries
+recursion
+recursion.exe
+recursion-demo
+recursion-demo.exe
+
+# Test output
+test_output.txt
+output.txt
+
+# ============================================================================
+# KEEP THESE FILES
+# ============================================================================
+
+# Source code
+!*.cpp
+!*.h
+!*.hpp
+!*.c
+
+# Documentation
+!README.md
+!LICENSE
+!.gitignore
+
+# Build configuration
+!Makefile
+!CMakeLists.txt
+
+# Test files
+!test*.cpp
+!tests/
